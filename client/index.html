@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="description" content="Give a good book another chapter. Discover, exchange, and share books with ReBook." />
+    <title>ReBook — books find their next reader</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('rebook-theme') === 'dark' ? 'dark' : 'light';
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

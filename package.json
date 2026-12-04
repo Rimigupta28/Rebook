@@ -1,0 +1,17 @@
+{
+  "name": "rebook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReBook - a credit-based book exchange platform",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "test": "npm test -w server",
+    "db:init": "npm run db:init -w server",
+    "start": "npm run start -w server"
+  }
+}
